@@ -1,0 +1,6 @@
+# Compiled binaries and temporary runner files
+*.exe
+*.o
+*.obj
+*.out
+tempCodeRunnerFile.c
